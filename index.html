@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site em Manutenção | Lar Gatinhos</title>
+    <style>
+        :root {
+            --cor-primaria: #6b4c9a;
+            --cor-primaria-escura: #52377a;
+            --cor-secundaria: #f4a261;
+            --cor-fundo: #f8f6fc;
+            --cor-card: #ffffff;
+            --cor-texto: #2d2a32;
+            --cor-texto-suave: #6c6875;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            line-height: 1.65;
+        }
+
+        /* Banner no topo igual ao restante do site */
+        .header-banner-topo {
+            width: 100%;
+            background-color: #fff;
+            border-radius: 0 0 32px 32px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .hero-banner-img {
+            width: 100%;
+            height: auto;
+            max-height: 440px;
+            object-fit: contain;
+            object-position: top center;
+            display: block;
+            background: #fff;
+        }
+
+        .faixa-slogan {
+            text-align: center;
+            padding: 18px 20px 6px;
+        }
+
+        .faixa-slogan p {
+            display: inline-block;
+            background: #fff;
+            color: var(--cor-primaria);
+            font-weight: 800;
+            font-size: 1rem;
+            letter-spacing: 0.3px;
+            padding: 8px 24px;
+            border-radius: 999px;
+            box-shadow: 0 4px 15px rgba(107, 76, 154, 0.08);
+            border: 1px solid #ece4f7;
+        }
+
+        /* Área central de manutenção */
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 28px 20px 44px;
+        }
+
+        .card-manutencao {
+            width: 100%;
+            max-width: 620px;
+            background: var(--cor-card);
+            border-radius: 22px;
+            padding: 40px 32px;
+            text-align: center;
+            box-shadow: 0 14px 36px rgba(107, 76, 154, 0.1);
+            border-top: 6px solid var(--cor-secundaria);
+            border-left: 1px solid #ede7f6;
+            border-right: 1px solid #ede7f6;
+            border-bottom: 1px solid #ede7f6;
+        }
+
+        .badge-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #f2ecfa;
+            color: var(--cor-primaria);
+            font-size: 0.84rem;
+            font-weight: 800;
+            padding: 6px 18px;
+            border-radius: 999px;
+            margin-bottom: 16px;
+            letter-spacing: 0.3px;
+        }
+
+        .ponto-status {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background-color: var(--cor-secundaria);
+            display: inline-block;
+        }
+
+        .card-manutencao h1 {
+            color: var(--cor-primaria);
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .card-manutencao p {
+            color: var(--cor-texto-suave);
+            font-size: 1.02rem;
+            max-width: 500px;
+            margin: 0 auto 28px;
+        }
+
+        .botoes-redes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .btn-rede {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 13px 26px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.96rem;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        }
+
+        .btn-rede:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(107, 76, 154, 0.22);
+        }
+
+        .btn-instagram {
+            background: linear-gradient(135deg, #833ab4, #c13584, #e1306c);
+            color: #ffffff;
+        }
+
+        .btn-facebook {
+            background-color: var(--cor-primaria);
+            color: #ffffff;
+        }
+
+        .btn-facebook:hover {
+            background-color: var(--cor-primaria-escura);
+        }
+
+        /* Rodapé institucional */
+        footer {
+            background: var(--cor-primaria-escura);
+            color: #fff;
+            text-align: center;
+            padding: 26px 20px;
+        }
+
+        footer p {
+            opacity: 0.92;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .hero-banner-img {
+                max-height: none;
+            }
+            .card-manutencao {
+                padding: 32px 22px;
+            }
+            .card-manutencao h1 {
+                font-size: 1.65rem;
+            }
+            .btn-rede {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <header class="header-banner-topo">
+            <img
+                src="assets/logo/hero-lar-gatinhos.png"
+                alt="Lar Gatinhos"
+                class="hero-banner-img"
+                onerror="this.src='https://placehold.co/1200x400/6b4c9a/ffffff?text=Lar+Gatinhos'"
+            >
+        </header>
+
+        <div class="faixa-slogan">
+            <p>Resgate, Cuidado e Adoção Responsável</p>
+        </div>
+    </div>
+
+    <main>
+        <section class="card-manutencao">
+            <span class="badge-status">
+                <span class="ponto-status"></span>
+                Atualização em andamento
+            </span>
+
+            <h1>Site em Manutenção</h1>
+
+            <p>
+                Estamos realizando melhorias no portal da <strong>ONG Lar Gatinhos Sorocaba</strong> para deixar tudo ainda mais organizado e completo. Voltamos em breve!
+            </p>
+
+            <div class="botoes-redes">
+                <a
+                    href="https://www.instagram.com/largatinhosorocaba/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-rede btn-instagram"
+                >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                    </svg>
+                    Acompanhar no Instagram
+                </a>
+
+                <a
+                    href="https://www.facebook.com/profile.php?id=61565746620611"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-rede btn-facebook"
+                >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+                    </svg>
+                    Visitar no Facebook
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>ONG Lar Gatinhos Sorocaba</strong> — Amor, Resgate e Adoção Responsável.</p>
+        <p style="margin-top: 4px; font-size: 0.82rem; opacity: 0.85;">CNPJ: 61.953.983/0001-75 • Sorocaba/SP</p>
+    </footer>
+
+</body>
+</html>
