@@ -1,5 +1,5 @@
 /* =========================================================
-   LAR DOS GATINHOS - MOTOR COMPLETO COM GOOGLE SHEETS
+   LAR GATINHOS - MOTOR COMPLETO COM GOOGLE SHEETS
    ========================================================= */
 const SPREADSHEET_ID = "1y139l0OucUYD2VncI02RvYTmkNOx_38tqFkRUt6SCxc";
 const LINK_FORMULARIO_ADOCAO = "https://docs.google.com/forms/d/e/1FAIpQLSdRWCAuDdSwlGB6dscTOuoNoRWBuma3x2r9VygIzxuZj3_jnA/viewform";
@@ -204,7 +204,7 @@ async function carregarPlanilhaGoogle() {
                 perfil: row[4] || "Negativo",
                 destaque: (row[5] || "").toUpperCase() === "SIM",
                 bio: row[6] || "Esperando um lar cheio de amor.",
-                foto: formatarUrlImagem(row[7]) || "https://placehold.co/400x350/6b4c9a/ffffff?text=Lar+dos+Gatinhos",
+                foto: formatarUrlImagem(row[7]) || "https://placehold.co/400x350/6b4c9a/ffffff?text=Lar+Gatinhos",
                 modalidade: normalizarModalidade(row[8])
             }));
         }
@@ -311,12 +311,12 @@ function preencherDadosGerais(geral) {
 
     const elWp = document.getElementById("link-whatsapp-parceiro");
     if (elWp) {
-        elWp.href = `https://wa.me/${geral.whatsapp}?text=${encodeURIComponent("Olá! Gostaria de cadastrar minha empresa como parceira do Lar dos Gatinhos.")}`;
+        elWp.href = `https://wa.me/${geral.whatsapp}?text=${encodeURIComponent("Olá! Gostaria de cadastrar minha empresa como parceira do Lar Gatinhos.")}`;
     }
 
     const linksWpRodape = document.querySelectorAll("#link-whatsapp-rodape, .link-whatsapp-geral");
     linksWpRodape.forEach(el => {
-        el.href = `https://wa.me/${geral.whatsapp}?text=${encodeURIComponent("Olá! Vim pelo site do Lar dos Gatinhos.")}`;
+        el.href = `https://wa.me/${geral.whatsapp}?text=${encodeURIComponent("Olá! Vim pelo site do Lar Gatinhos.")}`;
     });
 
     const isSubpagina = window.location.pathname.includes("/paginas/");
@@ -357,7 +357,7 @@ function renderizarCarrosselSecao(containerId, imagens, imgPadrao = "assets/logo
 
     container.innerHTML = `
         <div style="position: relative; width: 100%; border-radius: 14px; overflow: hidden; background: #111;">
-            <img id="${containerId}-img" src="${lista[0]}" alt="Lar dos Gatinhos" loading="lazy"
+            <img id="${containerId}-img" src="${lista[0]}" alt="Lar Gatinhos" loading="lazy"
                 style="width: 100%; height: auto; max-height: 440px; object-fit: cover; display: block;">
             ${temMultiplas ? `
                 <button type="button" onclick="mudarSlideSecao('${containerId}', -1)" aria-label="Anterior"
