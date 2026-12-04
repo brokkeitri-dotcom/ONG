@@ -1,5 +1,5 @@
 /* =========================================================
-   LAR DOS GATINHOS - DESIGN SYSTEM PROFISSIONAL (V13)
+   LAR GATINHOS - DESIGN SYSTEM PROFISSIONAL (V13)
    - Banner principal ocupando todo o topo (sem barra branca nem círculo)
    - Menu hambúrguer flutuante no canto superior direito do banner
    - Slogan "Resgate, Cuidado e Adoção Responsável" abaixo do banner
@@ -60,8 +60,10 @@ body {
 
 .hero-banner-img {
     width: 100%;
+    height: auto;
     max-height: 480px;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: top center;
     display: block;
     background: #fff;
 }
@@ -187,6 +189,9 @@ body {
 }
 
 @media (max-width: 600px) {
+    .hero-banner-img {
+        max-height: none;
+    }
     .menu-flutuante-container {
         top: 12px;
         right: 12px;
@@ -639,7 +644,8 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
-/* Empilha "Sua Marca no Lar dos Gatinhos" e "Seja um Colaborador!" no celular */
+
+/* Empilha cards no celular */
 @media (max-width: 768px) {
   .grid-colaborador,
   .parceria-grid,
@@ -653,6 +659,7 @@ footer p {
     gap: 24px !important;
   }
 }
+
 /* Ajusta o tamanho da imagem/logo dentro dos cards de parceiros */
 .grid-parceiros img,
 .grid-parceiros-pagina img,
@@ -664,4 +671,3 @@ footer p {
   height: auto;
   object-fit: contain;
 }
-
